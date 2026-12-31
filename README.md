@@ -5,7 +5,9 @@
   <a href="https://github.com/Vamkrishhh?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Vamkrishhh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Multi--Agent_RAG_%7C_LLMs-00C7B7?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/CodeFix_Arena-%235_Overall-FF6B35?style=for-the-badge" alt="CodeFix Arena #5" />
+  <img src="https://img.shields.io/badge/ICoCO_Accepted-DocQuery_AI-00C7B7?style=for-the-badge" alt="ICoCO Accepted" />
+  <img src="https://img.shields.io/badge/Open_To-Internships_%7C_GSoC_2027-4F46E5?style=for-the-badge" alt="Open to Internships & GSoC 2027" />
 </p>
 
 ---
@@ -16,6 +18,15 @@
 - 🛠️ Currently building **SentinelFlow** — a guardrailed multi-agent hybrid RAG & semantic LLM gateway platform (FastAPI, Qdrant, LangGraph, MCP, Next.js, PostgreSQL).
 - 💡 Active in hackathons & competitive problem-solving (**#5 overall** in Round 2 at AWSSBG-VNRVJIET **CodeFix Arena**; **DocQuery AI** accepted at **ICoCO**).
 - ⚡ Sharpening DSA & Java/Python logic building at [`logic-building-java`](https://github.com/Vamkrishhh/logic-building-java).
+
+---
+
+### 🛠️ Currently Building: SentinelFlow
+A guardrailed, bounded **four-agent hybrid RAG & MCP platform** backed by **FastAPI, Qdrant, LangGraph, Next.js, and PostgreSQL**.
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,postgres,python,ts,docker" alt="SentinelFlow Stack" />
+</p>
 
 ---
 
